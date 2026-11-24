@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-23",
+  "syncedAt": "2026-11-24",
   "source": "https://docs.google.com/spreadsheets/d/1qTBkH0K5zE-e5OXsUo6Prmo2QGmYNWf63Y-iLQqdBaA",
   "sourceUpdatedAt": "2026-11-22",
   "returnsAsOf": "2026-10-30",
@@ -2016,6 +2016,21 @@
       "addedAt": null
     },
     {
+      "id": "IE00097WZHZ9",
+      "type": "etf",
+      "isin": "IE00097WZHZ9",
+      "name": "iShares FTSE All World UCITS ETF",
+      "assetClass": "Renta Variable",
+      "region": "Global",
+      "ter": 0.07,
+      "totalCost": 0.07,
+      "distribution": "Acumulación",
+      "currency": "EUR",
+      "ticker": "FTAW/FTSS",
+      "degiroExchange": null,
+      "addedAt": null
+    },
+    {
       "id": "IE00BFY0GT14",
       "type": "etf",
       "isin": "IE00BFY0GT14",
@@ -2091,21 +2106,6 @@
       "addedAt": null
     },
     {
-      "id": "IE00097WZHZ9",
-      "type": "etf",
-      "isin": "IE00097WZHZ9",
-      "name": "iShares FTSE All World UCITS ETF",
-      "assetClass": "Renta Variable",
-      "region": "Global",
-      "ter": 0.07,
-      "totalCost": 0.07,
-      "distribution": "Acumulación",
-      "currency": "EUR",
-      "ticker": "FTAW/FTSS",
-      "degiroExchange": null,
-      "addedAt": null
-    },
-    {
       "id": "IE00BK5BQT80",
       "type": "etf",
       "isin": "IE00BK5BQT80",
@@ -2162,7 +2162,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "SPYI/IMIE",
-      "degiroExchange": "Xetra",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -2177,7 +2177,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "IWDA/EUNL",
-      "degiroExchange": "Euronext Ams",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -2222,7 +2222,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "IUSN",
-      "degiroExchange": "Xetra",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -2342,7 +2342,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "XDPU",
-      "degiroExchange": "Xetra",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -2402,7 +2402,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "ZPRR/R2US",
-      "degiroExchange": "Xetra",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -2477,7 +2477,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "MEUD",
-      "degiroExchange": "Borsa italiana",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -2537,7 +2537,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "IMAE/EUNK",
-      "degiroExchange": "Euronext Ams",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -2822,7 +2822,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "EMIM/IS3N",
-      "degiroExchange": "Euronext Ams",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -3242,7 +3242,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "AGGH",
-      "degiroExchange": "Xetra",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -3287,7 +3287,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "CBU2",
-      "degiroExchange": "Euronext Ams",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -3377,7 +3377,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "DBZB",
-      "degiroExchange": "Xetra",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -3407,7 +3407,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "MTI",
-      "degiroExchange": "Euronext Ams",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
@@ -3437,7 +3437,7 @@
       "distribution": "Acumulación",
       "currency": "EUR",
       "ticker": "TIP1E",
-      "degiroExchange": "Borsa italiana",
+      "degiroExchange": null,
       "addedAt": null
     },
     {
