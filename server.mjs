@@ -12,6 +12,9 @@ import { handle } from './api/fund.ts';
 const PORT = Number(process.env.PORT) || 80;
 const DIST = fileURLToPath(new URL('./dist/', import.meta.url));
 const MAX_ENTRIES = 2000;
+// Each uncached lookup costs several FT.com requests: cap new lookups per visitor so nobody can get the home IP blocked.
+const RATE_LIMIT = Number(process.env.RATE_LIMIT) || 30; // new upstream lookups per visitor per minute (cache hits are free)
+const RATE_WINDOW = 60_000;
 
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
@@ -57,7 +60,20 @@ function refresh(key, url) {
   return p;
 }
 
-async function api(url, res) {
+/** visitor → { count, reset } for the current window. */
+const visitors = new Map();
+/** Counts one new upstream lookup for this visitor; false when over the limit. */
+function allow(visitor, now) {
+  let v = visitors.get(visitor);
+  if (!v || now >= v.reset) {
+    if (visitors.size > 10_000) for (const [k, x] of visitors) if (now >= x.reset) visitors.delete(k);
+    v = { count: 0, reset: now + RATE_WINDOW };
+    visitors.set(visitor, v);
+  }
+  return ++v.count <= RATE_LIMIT;
+}
+
+async function api(url, req, res) {
   const key = url.pathname + url.search;
   const now = Date.now();
   let entry = cache.get(key);
@@ -68,6 +84,12 @@ async function api(url, res) {
     state = 'STALE';
     refresh(key, url).catch(() => {}); // serve stale now, revalidate in background
   } else {
+    // Only Cloudflare reaches the container (no published ports), so CF-Connecting-IP is the real visitor.
+    const visitor = req.headers['cf-connecting-ip'] || req.socket.remoteAddress || '?';
+    if (!inflight.has(key) && !allow(visitor, now)) {
+      res.writeHead(429, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'Retry-After': String(Math.ceil((visitors.get(visitor).reset - now) / 1000)), ...SECURITY });
+      return res.end(JSON.stringify({ error: 'Demasiadas consultas; prueba en un minuto' }));
+    }
     state = 'MISS';
     entry = await refresh(key, url);
   }
@@ -114,7 +136,7 @@ const server = createServer(async (req, res) => {
       return res.end();
     }
     const url = new URL(req.url ?? '/', 'http://localhost');
-    if (url.pathname === '/api/fund') return await api(url, res);
+    if (url.pathname === '/api/fund') return await api(url, req, res);
     return await serveStatic(url, res, req.method === 'HEAD');
   } catch (err) {
     console.error(req.url, err);
@@ -124,4 +146,5 @@ const server = createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => console.log(`Invertario escuchando en :${PORT}`));
-for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, () => server.close(() => process.exit(0)));
+// closeAllConnections: don't wait for idle keep-alive connections, so `docker stop` is instant.
+for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, () => { server.close(() => process.exit(0)); server.closeAllConnections(); });
