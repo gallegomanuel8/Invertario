@@ -1,0 +1,10 @@
+[Unit]
+Description=Actualización diaria de Invertario (tras la sincronización de las 05:30 UTC en GitHub)
+
+[Timer]
+OnCalendar=*-*-* 06:15:00 UTC
+OnCalendar=*-*-* 18:15:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

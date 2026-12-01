@@ -1,0 +1,9 @@
+[Unit]
+Description=Actualiza Invertario desde GitHub y reconstruye si hay cambios
+Wants=network-online.target
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+User=debian
+ExecStart=/opt/invertario/deploy/update.sh

@@ -7,7 +7,7 @@
 Fondos indexados, ETFs, planes de pensiones y productos alternativos disponibles en España,
 con sus costes reales y dónde contratarlos. Sin registro y sin que tus datos salgan del navegador.
 
-[**invertario.vercel.app**](https://invertario.vercel.app) · Vite + React + TypeScript · Datos actualizados cada día
+[**invertario.malonso.dev**](https://invertario.malonso.dev) · Vite + React + TypeScript · Datos actualizados cada día
 
 </div>
 
@@ -122,7 +122,7 @@ Importa los CSV de **plusvalías y minusvalías** que descargas de tu bróker (u
 
 1. `scripts/sync-funds.mjs` descarga como CSV las pestañas *Fondos*, *ETFs* y *Planes pensiones* de la hoja comunitaria y añade los productos curados de `scripts/alternatives.json`. Si un ISIN está en ambos sitios, gana la hoja.
 2. Genera `src/data/funds.json`. Conserva `addedAt` de los productos conocidos y pone la fecha de hoy a los nuevos. «Nuevo» dura 30 días (`NEW_DAYS` en `src/data.ts`).
-3. Si hay cambios, hace commit y push, y Vercel redespliega solo.
+3. Si hay cambios, hace commit y push. El servidor trae `main` dos veces al día (06:15 y 18:15 UTC) y, si hay commits nuevos, reconstruye la web.
 
 ### Productos curados
 
@@ -201,6 +201,14 @@ Las capturas de este README están en `docs/screenshots/` y se hicieron con **da
 
 ## Despliegue
 
-Importa el repositorio en Vercel. Detecta Vite solo (build `npm run build`, salida `dist`) y no requiere variables de entorno.
+Se aloja en un servidor propio con Docker, detrás de un túnel de Cloudflare, en **invertario.malonso.dev**. No necesita variables de entorno.
+
+- **`Dockerfile`**: compila la web con Node 24 y la imagen final solo lleva `dist/`, `api/fund.ts` y `server.mjs`. Se ejecuta con un usuario sin privilegios.
+- **`server.mjs`**: servidor sin dependencias. Sirve `dist/` (con caché de un año en `/assets/*`) y `/api/fund`, que llama al mismo `handle()` que el modo de desarrollo. Node carga el `.ts` directamente. Las respuestas de la API se guardan en memoria el tiempo que indica `handle()` (una semana los fondos, una hora los precios, 12 h el histórico), hasta 2.000 entradas, y las peticiones simultáneas a la misma URL comparten una sola consulta a FT.com.
+- **`docker-compose.yml`**: contenedor `invertario` en la red del túnel, sin puertos publicados y con 128 MB de memoria.
+- **`./deploy.sh`**: el servidor tiene un clon del repo en `/opt/invertario`, así que se despliega lo que hay en GitHub (`main`), nunca ficheros locales fuera de git. La primera vez clona el repo e instala el temporizador.
+- **`deploy/update.sh`** + **`invertario-update.timer`**: dos veces al día traen `main` y reconstruyen solo si hay commits nuevos, que es como llegan los datos de la sincronización diaria.
+
+En Cloudflare Zero Trust, el túnel publica `invertario.malonso.dev` → `http://invertario:80`.
 
 Para que el workflow pueda hacer push, en GitHub ve a *Settings → Actions → General → Workflow permissions* y activa **Read and write permissions**.

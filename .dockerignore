@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.github
+.claude
+.vercel
+.env*
+.DS_Store
+*.log
+*.tsbuildinfo
+docs
+deploy
+csv de ejemplo*
+/*.png

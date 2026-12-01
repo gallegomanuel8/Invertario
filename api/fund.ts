@@ -268,10 +268,11 @@ export async function lookupHistory(isin: string, years: number): Promise<PriceH
   return null;
 }
 
-/** Shared HTTP handler (Vercel function and Vite dev middleware). */
+/** Shared HTTP handler (server.mjs in production, Vite dev middleware). */
 export async function handle(url: URL): Promise<Response> {
   const isin = (url.searchParams.get('isin') ?? '').toUpperCase().trim();
-  // Cache only at Vercel's edge: browsers must not cache (the app already throttles requests, and
+  // Vercel-CDN-Cache-Control is the server-side cache rule (server.mjs keeps responses in memory for that
+  // long; the header name comes from Vercel's edge, where it used to run). Browsers must not cache (the app already throttles requests, and
   // browser stale-while-revalidate would fire extra background requests).
   const json = (body: unknown, status: number, cache: string) =>
     new Response(JSON.stringify(body), {
@@ -303,7 +304,7 @@ export async function handle(url: URL): Promise<Response> {
 }
 
 // GET /api/fund?isin=XX0000000000 → FundInfo; with &since=YYYY-MM-DD → PriceInfo; with &history=5y → PriceHistory. Receives only the ISIN (and a date).
-// Kept in a single file: Vercel runs it as native ESM, where extensionless relative imports fail.
+// Kept in a single file with no imports: Node loads it directly with type stripping (server.mjs).
 export function GET(request: Request) {
   return handle(new URL(request.url));
 }
