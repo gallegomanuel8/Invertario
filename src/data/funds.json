@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-11-24",
+  "syncedAt": "2026-12-03",
   "source": "https://docs.google.com/spreadsheets/d/1qTBkH0K5zE-e5OXsUo6Prmo2QGmYNWf63Y-iLQqdBaA",
-  "sourceUpdatedAt": "2026-11-22",
+  "sourceUpdatedAt": null,
   "returnsAsOf": "2026-10-30",
   "platforms": [
     "MyInvestor",
@@ -1969,6 +1969,21 @@
       "ticker": "F50A",
       "degiroExchange": null,
       "addedAt": null
+    },
+    {
+      "id": "IE00BD4TXV59",
+      "type": "etf",
+      "isin": "IE00BD4TXV59",
+      "name": "UBS Core MSCI World UCITS ETF",
+      "assetClass": "Renta Variable",
+      "region": "Global",
+      "ter": 0.06,
+      "totalCost": 0.06,
+      "distribution": "Acumulación",
+      "currency": "EUR",
+      "ticker": "UETW",
+      "degiroExchange": null,
+      "addedAt": "2026-12-03"
     },
     {
       "id": "IE000VAHT5T0",
