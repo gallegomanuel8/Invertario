@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-03",
+  "syncedAt": "2026-12-04",
   "source": "https://docs.google.com/spreadsheets/d/1qTBkH0K5zE-e5OXsUo6Prmo2QGmYNWf63Y-iLQqdBaA",
   "sourceUpdatedAt": null,
-  "returnsAsOf": "2026-10-30",
+  "returnsAsOf": "2026-11-30",
   "platforms": [
     "MyInvestor",
     "Openbank",
@@ -56,8 +56,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.13,
       "index": "MSCI World",
-      "return3y": 20.05,
-      "return5y": 11.28,
+      "return3y": 17.49,
+      "return5y": 11.02,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -81,8 +81,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.14,
       "index": "MSCI World",
-      "return3y": 19.99,
-      "return5y": 11.26,
+      "return3y": 17.44,
+      "return5y": 11,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -109,8 +109,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.17,
       "index": "MSCI World",
-      "return3y": 20,
-      "return5y": 11.23,
+      "return3y": 17.44,
+      "return5y": 10.98,
       "platforms": [
         "IronIA",
         "SelfBank"
@@ -134,8 +134,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.19,
       "index": "MSCI World",
-      "return3y": 19.97,
-      "return5y": 11.19,
+      "return3y": 17.42,
+      "return5y": 10.94,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -162,8 +162,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.24,
       "index": "MSCI World",
-      "return3y": 19.96,
-      "return5y": 11.11,
+      "return3y": 17.38,
+      "return5y": 10.85,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -187,8 +187,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.23,
       "index": "MSCI World",
-      "return3y": null,
-      "return5y": null,
+      "return3y": 17.35,
+      "return5y": 10.69,
       "platforms": [
         "TradeRepublic"
       ],
@@ -207,8 +207,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.33,
       "index": "MSCI World",
-      "return3y": 19.84,
-      "return5y": 11,
+      "return3y": 17.26,
+      "return5y": 10.74,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -235,7 +235,7 @@
       "operatingCosts": 0.04,
       "totalCost": 0.56,
       "index": "MSCI World",
-      "return3y": 19.95,
+      "return3y": 17.01,
       "return5y": null,
       "platforms": [
         "Openbank",
@@ -279,8 +279,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.22,
       "index": "FTSE Developed All Cap Choice Index",
-      "return3y": 20.19,
-      "return5y": 10.02,
+      "return3y": 17.34,
+      "return5y": 9.78,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -303,8 +303,8 @@
       "operatingCosts": 0.06,
       "totalCost": 0.36,
       "index": "MSCI World Small Cap",
-      "return3y": 18.25,
-      "return5y": 6.98,
+      "return3y": 16.19,
+      "return5y": 7.56,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -327,8 +327,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.26,
       "index": "FTSE EPRA/NAREIT DEVELOPED",
-      "return3y": 10.11,
-      "return5y": 0.58,
+      "return3y": 8.86,
+      "return5y": 1.19,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -349,8 +349,8 @@
       "operatingCosts": 0.07,
       "totalCost": 0.39,
       "index": "FTSE EPRA/NAREIT DEVELOPED",
-      "return3y": 9.98,
-      "return5y": 0.48,
+      "return3y": 8.77,
+      "return5y": 1.07,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -373,8 +373,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.09,
       "index": "MSCI North America",
-      "return3y": 20.91,
-      "return5y": 11.91,
+      "return3y": 18.34,
+      "return5y": 11.45,
       "platforms": [
         "MyInvestor",
         "TradeRepublic"
@@ -398,8 +398,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.24,
       "index": "MSCI North America (custom 4pm LUX)",
-      "return3y": 21.32,
-      "return5y": 11.98,
+      "return3y": 18.19,
+      "return5y": 11.04,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -420,8 +420,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.3,
       "index": "MSCI North America ESG Broad CTB Select Index",
-      "return3y": 19.57,
-      "return5y": 10.81,
+      "return3y": 17.01,
+      "return5y": 10.43,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -448,8 +448,8 @@
       "operatingCosts": 0,
       "totalCost": 0.06,
       "index": "S&P 500",
-      "return3y": 20.65,
-      "return5y": 12.36,
+      "return3y": 18.24,
+      "return5y": 11.8,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -476,8 +476,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.11,
       "index": "S&P 500",
-      "return3y": 20.6,
-      "return5y": 12.29,
+      "return3y": 18.19,
+      "return5y": 11.73,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -503,8 +503,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.45,
       "index": "S&P 500",
-      "return3y": 20.24,
-      "return5y": 11.94,
+      "return3y": 17.84,
+      "return5y": 11.38,
       "platforms": [
         "IronIA",
         "Renta 4"
@@ -524,8 +524,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.15,
       "index": "MSCI Europe",
-      "return3y": 17.4,
-      "return5y": 9.74,
+      "return3y": 14.88,
+      "return5y": 10.24,
       "platforms": [
         "MyInvestor",
         "TradeRepublic"
@@ -549,8 +549,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.14,
       "index": "MSCI Europe",
-      "return3y": 17.31,
-      "return5y": 9.65,
+      "return3y": 14.79,
+      "return5y": 10.16,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -576,8 +576,8 @@
       "operatingCosts": 0.18,
       "totalCost": 0.28,
       "index": "MSCI Europe",
-      "return3y": 17.26,
-      "return5y": 9.61,
+      "return3y": 14.74,
+      "return5y": 10.12,
       "platforms": [
         "MyInvestor",
         "TradeRepublic",
@@ -603,8 +603,8 @@
       "operatingCosts": 0.07,
       "totalCost": 0.22,
       "index": "MSCI Europe",
-      "return3y": 17.29,
-      "return5y": 9.65,
+      "return3y": 14.74,
+      "return5y": 10.12,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -628,8 +628,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.34,
       "index": "MSCI Europe",
-      "return3y": 17.19,
-      "return5y": 9.52,
+      "return3y": 14.68,
+      "return5y": 10.03,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -653,8 +653,8 @@
       "operatingCosts": 0.07,
       "totalCost": 0.36,
       "index": "MSCI Europe",
-      "return3y": 17.11,
-      "return5y": 9.49,
+      "return3y": 14.57,
+      "return5y": 9.95,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -681,8 +681,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.3,
       "index": "MSCI Europe",
-      "return3y": 17.13,
-      "return5y": 9.55,
+      "return3y": 14.75,
+      "return5y": 9.91,
       "platforms": [
         "SelfBank"
       ],
@@ -701,8 +701,8 @@
       "operatingCosts": 0.03,
       "totalCost": 0.47,
       "index": "MSCI Europe",
-      "return3y": 16.89,
-      "return5y": 9.21,
+      "return3y": 14.36,
+      "return5y": 9.72,
       "platforms": [
         "IronIA",
         "Renta 4"
@@ -722,8 +722,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.59,
       "index": "MSCI Europe",
-      "return3y": 16.78,
-      "return5y": 9.23,
+      "return3y": 14.4,
+      "return5y": 9.58,
       "platforms": [
         "Openbank",
         "IronIA",
@@ -746,8 +746,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.19,
       "index": "FTSE Developed Europe Choice Index",
-      "return3y": 16.2,
-      "return5y": 8.66,
+      "return3y": 13.88,
+      "return5y": 9.27,
       "platforms": [
         "IronIA",
         "TradeRepublic",
@@ -769,8 +769,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.16,
       "index": "MSCI EMU",
-      "return3y": 18.56,
-      "return5y": 9.75,
+      "return3y": 15.43,
+      "return5y": 10.41,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -796,8 +796,8 @@
       "operatingCosts": 0.09,
       "totalCost": 0.42,
       "index": "MSCI EMU",
-      "return3y": 18.4,
-      "return5y": 9.63,
+      "return3y": 15.27,
+      "return5y": 10.27,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -822,8 +822,8 @@
       "operatingCosts": 0.1,
       "totalCost": 0.56,
       "index": "MSCI EMU",
-      "return3y": 18.2,
-      "return5y": 9.37,
+      "return3y": 15.06,
+      "return5y": 10.03,
       "platforms": [
         "IronIA",
         "Renta 4"
@@ -847,8 +847,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.17,
       "index": "MSCI Japan",
-      "return3y": 19.29,
-      "return5y": 10.29,
+      "return3y": 16.75,
+      "return5y": 9.93,
       "platforms": [
         "MyInvestor",
         "TradeRepublic"
@@ -872,8 +872,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.12,
       "index": "MSCI Japan",
-      "return3y": 19.25,
-      "return5y": 10.27,
+      "return3y": 16.7,
+      "return5y": 9.9,
       "platforms": [
         "MyInvestor",
         "TradeRepublic",
@@ -899,8 +899,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.19,
       "index": "MSCI Japan",
-      "return3y": 19.26,
-      "return5y": 10.26,
+      "return3y": 16.73,
+      "return5y": 9.9,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -925,8 +925,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.17,
       "index": "MSCI Japan",
-      "return3y": 19.23,
-      "return5y": 10.23,
+      "return3y": 16.69,
+      "return5y": 9.88,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -952,8 +952,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.44,
       "index": "MSCI Japan",
-      "return3y": 18.92,
-      "return5y": 9.95,
+      "return3y": 16.18,
+      "return5y": 9.56,
       "platforms": [
         "IronIA",
         "Renta 4"
@@ -973,8 +973,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.2,
       "index": "MSCI Pacific ex Japan",
-      "return3y": 16.07,
-      "return5y": 7.25,
+      "return3y": 13.86,
+      "return5y": 7.59,
       "platforms": [
         "MyInvestor",
         "TradeRepublic"
@@ -998,8 +998,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.25,
       "index": "MSCI Pacific ex Japan",
-      "return3y": 16.03,
-      "return5y": 7.21,
+      "return3y": 13.82,
+      "return5y": 7.55,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1024,8 +1024,8 @@
       "operatingCosts": 0.03,
       "totalCost": 0.19,
       "index": "MSCI Pacific ex Japan",
-      "return3y": 16.01,
-      "return5y": 7.2,
+      "return3y": 13.8,
+      "return5y": 7.54,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1052,8 +1052,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.48,
       "index": "MSCI Pacific ex Japan",
-      "return3y": 15.71,
-      "return5y": 6.93,
+      "return3y": 13.52,
+      "return5y": 7.27,
       "platforms": [
         "IronIA",
         "Renta 4"
@@ -1097,8 +1097,8 @@
       "operatingCosts": 0.06,
       "totalCost": 0.26,
       "index": "MSCI Emerging Markets",
-      "return3y": 20.25,
-      "return5y": 7.59,
+      "return3y": 18.37,
+      "return5y": 7.84,
       "platforms": [
         "MyInvestor",
         "TradeRepublic"
@@ -1122,8 +1122,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.24,
       "index": "MSCI Emerging Markets",
-      "return3y": 20.3,
-      "return5y": 7.6,
+      "return3y": 18.46,
+      "return5y": 7.83,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -1147,8 +1147,8 @@
       "operatingCosts": 0.1,
       "totalCost": 0.33,
       "index": "MSCI Emerging Markets",
-      "return3y": 19.97,
-      "return5y": 7.52,
+      "return3y": 18.15,
+      "return5y": 7.86,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1175,8 +1175,8 @@
       "operatingCosts": 0.06,
       "totalCost": 0.38,
       "index": "MSCI Emerging Markets",
-      "return3y": 20.1,
-      "return5y": 7.45,
+      "return3y": 18.22,
+      "return5y": 7.71,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -1200,8 +1200,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.25,
       "index": "MSCI Emerging Markets",
-      "return3y": 19.81,
-      "return5y": 7.47,
+      "return3y": 17.95,
+      "return5y": 7.71,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1228,8 +1228,8 @@
       "operatingCosts": 0.07,
       "totalCost": 0.5,
       "index": "MSCI Emerging Markets",
-      "return3y": 20,
-      "return5y": 7.33,
+      "return3y": 18.16,
+      "return5y": 7.55,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -1256,8 +1256,8 @@
       "operatingCosts": 0.07,
       "totalCost": 0.65,
       "index": "MSCI Emerging Markets",
-      "return3y": 19.51,
-      "return5y": 7.16,
+      "return3y": 17.64,
+      "return5y": 7.39,
       "platforms": [
         "IronIA",
         "Renta 4"
@@ -1277,8 +1277,8 @@
       "operatingCosts": 0.1,
       "totalCost": 0.35,
       "index": "FTSE Emerging All Cap Choice Index",
-      "return3y": 16.31,
-      "return5y": 6,
+      "return3y": 15.46,
+      "return5y": 6.44,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1388,8 +1388,8 @@
       "operatingCosts": 0,
       "totalCost": 0.1,
       "index": "FTSE EMU Government Bond Index",
-      "return3y": 2.21,
-      "return5y": -2.71,
+      "return3y": 1.56,
+      "return5y": -2.82,
       "platforms": [
         "MyInvestor",
         "TradeRepublic"
@@ -1409,8 +1409,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.17,
       "index": "Bloomberg Barclays Euro Government Float Adjusted Bond",
-      "return3y": 2.23,
-      "return5y": -2.58,
+      "return3y": 1.65,
+      "return5y": -2.66,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1545,8 +1545,8 @@
       "operatingCosts": 0,
       "totalCost": 0.13,
       "index": "Markit iBoxx Eurozone AAA Index",
-      "return3y": 1.53,
-      "return5y": -3.18,
+      "return3y": 0.78,
+      "return5y": -3.47,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -1613,8 +1613,8 @@
       "operatingCosts": 0.05,
       "totalCost": 0.19,
       "index": "Bloomberg Euro Treasury 50bn Bond Index",
-      "return3y": 2.09,
-      "return5y": -2.63,
+      "return3y": 1.5,
+      "return5y": -2.73,
       "platforms": [
         "MyInvestor",
         "IronIA"
@@ -1720,8 +1720,8 @@
       "operatingCosts": 0.04,
       "totalCost": 0.38,
       "index": "Bloomberg Euro Treasury 50bn Bond Index",
-      "return3y": 1.88,
-      "return5y": -2.82,
+      "return3y": 1.29,
+      "return5y": -2.93,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -1768,8 +1768,8 @@
       "operatingCosts": 0,
       "totalCost": 0.39,
       "index": "Bloomberg Barclays Global Treasury Bond \"Euro Core\" Index",
-      "return3y": 0.8,
-      "return5y": -3.8,
+      "return3y": 0.24,
+      "return5y": -3.96,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -1790,8 +1790,8 @@
       "operatingCosts": 0.02,
       "totalCost": 0.41,
       "index": "FTSE EMU Government Bond Index",
-      "return3y": 1.91,
-      "return5y": -2.92,
+      "return3y": 1.29,
+      "return5y": -3.02,
       "platforms": [
         "MyInvestor",
         "Openbank",
@@ -1860,8 +1860,8 @@
       "operatingCosts": 0.01,
       "totalCost": 0.13,
       "index": "Barclays Global Inflation-Linked: Eurozone - Euro CPI",
-      "return3y": 2.22,
-      "return5y": -0.36,
+      "return3y": 1.56,
+      "return5y": -0.57,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1884,8 +1884,8 @@
       "operatingCosts": 0,
       "totalCost": 0.1,
       "index": "Barclays Euro Government Inflation-Linked Bond Index",
-      "return3y": 1.98,
-      "return5y": -0.39,
+      "return3y": 1.37,
+      "return5y": -0.57,
       "platforms": [
         "MyInvestor",
         "IronIA",
@@ -1906,8 +1906,8 @@
       "operatingCosts": 0,
       "totalCost": 0.13,
       "index": "Barclays Euro Government Inflation-Linked Bond Index",
-      "return3y": 1.95,
-      "return5y": -0.42,
+      "return3y": 1.34,
+      "return5y": -0.6,
       "platforms": [
         "MyInvestor",
         "Openbank",
